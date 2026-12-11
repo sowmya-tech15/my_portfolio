@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Nodes from './components/Nodes';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Stats from './components/Stats';
+import Skills from './components/Skills';
+import Projects from './components/Projects';
+import Experience from './components/Experience';
+import Education from './components/Education';
+import Ask from './components/Ask';
+import ResumeCta from './components/ResumeCta';
+import Contact from './components/Contact';
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Nodes />
+      <Navbar />
+      <main>
+        <Hero />
+        <Stats />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Education />
+        <Ask />
+        <ResumeCta />
+        <Contact />
+      </main>
+    </>
   );
 }
-
-export default App;
