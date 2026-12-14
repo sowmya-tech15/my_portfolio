@@ -101,7 +101,6 @@ function Book() {
   ];
   const T = leaves.length;
 
-  // open to chapter 1 automatically when the book scrolls into view
   useEffect(() => {
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) { io.disconnect(); setTimeout(() => setN((v) => (v === 0 ? 1 : v)), 700); }
@@ -142,32 +141,7 @@ function Book() {
   );
 }
 
-// phones: simple stacked cards
-function Stack() {
-  return (
-    <div className="stk">
-      {chapters.map((c) => (
-        <div className="stk-card" key={c.ch} style={{ '--c': c.color }}>
-          <Ring c={c} on />
-          <div>
-            <div className="chap">Chapter {c.ch} · {c.years}</div>
-            <div className="ttl" style={{ fontSize: 19 }}>{c.title}</div>
-            <div className="sub">{c.inst}</div>
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 export default function Education() {
-  const [wide, setWide] = useState(window.innerWidth >= 780);
-  useEffect(() => {
-    const on = () => setWide(window.innerWidth >= 780);
-    window.addEventListener('resize', on);
-    return () => window.removeEventListener('resize', on);
-  }, []);
-
   return (
     <section id="education" className="edu">
       <div className="edu-head">
