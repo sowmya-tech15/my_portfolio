@@ -31,7 +31,7 @@ export default function Experience() {
   return (
     <section id="experience" className="jn" style={{ '--mute': '#475569' }}>
       <h2>Professional Journey</h2>
-      <p>From the classroom to the coderoom. Click a stop on the road.</p>
+      <p>From the classroom to the coderoom.</p>
 
       <div className="jn-track" ref={ref}>
         <div className="jn-line"><i style={{ width: `${(a / (n - 1)) * 100}%` }} /></div>

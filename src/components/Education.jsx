@@ -137,7 +137,7 @@ function Book() {
         </div>
         <button className="nav-btn" onClick={() => go(n + 1)} disabled={n === T} aria-label="Next page">→</button>
       </div>
-      <p className="hint">Click the pages or use the arrows to turn them</p>
+      {/* <p className="hint">Click the pages or use the arrows to turn them</p> */}
     </>
   );
 }

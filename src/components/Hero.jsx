@@ -47,7 +47,7 @@ export default function Hero() {
   return (
     <section className="hero">
       <div>
-        <p className="term">sowra scan --candidate sowmya</p>
+        {/* <p className="term">sowra scan --candidate sowmya</p> */}
         <h1><span className="grad">{profile.name}</span></h1>
         <p className="tagline">{profile.tagline}</p>
         <p className="lead">{profile.intro}</p>
