@@ -3,7 +3,7 @@ import './ResumeCta.css';
 import { profile } from '../data/resume';
 
 const steps = ['Packing skills…', 'Compiling experience…', 'Adding projects…', 'Signing PDF…'];
-const FILE = '/resume(updated).pdf'; // put your resume PDF in the public folder with this name
+const FILE = '/Resume(updated).pdf'; // put your resume PDF in the public folder with this name
 
 export default function ResumeCta() {
   const [phase, setPhase] = useState(-1); // -1 idle, 0-3 building, 4 done
