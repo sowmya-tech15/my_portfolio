@@ -174,7 +174,7 @@ export default function Education() {
         <h2>Education Details</h2>
         <p>Building knowledge, achieving dreams</p>
       </div>
-      {wide ? <Book /> : <Stack />}
+      <Book />
     </section>
   );
 }
