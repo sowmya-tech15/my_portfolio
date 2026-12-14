@@ -5,7 +5,7 @@ export const profile = {
   role: 'Full-Stack Developer',
   tagline: 'From Classroom to Coderoom',
   intro:
-    'Full-stack developer who spent three years teaching and heading a computer engineering department, and now ships production apps with React, Angular, Node.js and SQL.',
+    'Full-stack developer who spent four years teaching and heading a computer engineering department, and now ships production apps with React, Angular, Node.js and SQL.',
   email: 'nsowmya564@gmail.com',
   phone: '+91 9392804233',
   phoneLink: 'tel:+919392804233',
@@ -159,7 +159,7 @@ const validate = (schema) => (req, res, next) => {
 export const stats = [
   { to: 4, label: 'live products shipped' },
   { to: 3, label: 'ML and AI projects' },
-  { to: 3, label: 'years teaching and leading' },
+  { to: 4, label: 'years teaching and leading' },
   { to: 9.2, label: 'M.Tech CGPA' },
 ];
 

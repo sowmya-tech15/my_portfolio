@@ -57,7 +57,7 @@ export default function Skills() {
       <style>{'@keyframes skIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}'}</style>
       <div style={{ textAlign: 'center', marginBottom: 50 }}>
         <h2 style={S.title}>Technical Capabilities</h2>
-        <p style={{ color: '#64748b', fontWeight: 500, fontSize: 15 }}>Where engineering expertise meets academic leadership. Hover a node.</p>
+        <p style={{ color: '#64748b', fontWeight: 500, fontSize: 15 }}>Where engineering expertise meets academic leadership.</p>
       </div>
 
       <div ref={wrap} style={{ position: 'relative', display: 'flex', flexDirection: wide ? 'row' : 'column', gap: 40, alignItems: 'stretch' }}>
@@ -86,7 +86,7 @@ export default function Skills() {
               <span style={{ fontSize: 22 }}>⚡</span>
               <div>
                 <h3 style={{ fontSize: 16, fontWeight: 'bold', margin: 0 }}>My tech stack</h3>
-                <p style={{ fontSize: 12, margin: 0, opacity: 0.92 }}>Pick a group to see what is inside</p>
+                {/* <p style={{ fontSize: 12, margin: 0, opacity: 0.92 }}>Pick a group to see what is inside</p> */}
               </div>
             </div>
           </div>

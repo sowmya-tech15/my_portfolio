@@ -137,36 +137,36 @@ function Book() {
         </div>
         <button className="nav-btn" onClick={() => go(n + 1)} disabled={n === T} aria-label="Next page">→</button>
       </div>
-      <p className="hint">Click the pages or use the arrows to turn them</p>
+      {/* <p className="hint">Click the pages or use the arrows to turn them</p> */}
     </>
   );
 }
 
-// phones: simple stacked cards
-function Stack() {
-  return (
-    <div className="stk">
-      {chapters.map((c) => (
-        <div className="stk-card" key={c.ch} style={{ '--c': c.color }}>
-          <Ring c={c} on />
-          <div>
-            <div className="chap">Chapter {c.ch} · {c.years}</div>
-            <div className="ttl" style={{ fontSize: 19 }}>{c.title}</div>
-            <div className="sub">{c.inst}</div>
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-}
+// // phones: simple stacked cards
+// function Stack() {
+//   return (
+//     <div className="stk">
+//       {chapters.map((c) => (
+//         <div className="stk-card" key={c.ch} style={{ '--c': c.color }}>
+//           <Ring c={c} on />
+//           <div>
+//             <div className="chap">Chapter {c.ch} · {c.years}</div>
+//             <div className="ttl" style={{ fontSize: 19 }}>{c.title}</div>
+//             <div className="sub">{c.inst}</div>
+//           </div>
+//         </div>
+//       ))}
+//     </div>
+//   );
+// }
 
 export default function Education() {
-  const [wide, setWide] = useState(window.innerWidth >= 780);
-  useEffect(() => {
-    const on = () => setWide(window.innerWidth >= 780);
-    window.addEventListener('resize', on);
-    return () => window.removeEventListener('resize', on);
-  }, []);
+  // const [wide, setWide] = useState(window.innerWidth >= 780);
+  // useEffect(() => {
+  //   const on = () => setWide(window.innerWidth >= 780);
+  //   window.addEventListener('resize', on);
+  //   return () => window.removeEventListener('resize', on);
+  // }, []);
 
   return (
     <section id="education" className="edu">

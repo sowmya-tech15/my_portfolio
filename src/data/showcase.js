@@ -3,7 +3,7 @@
 export const projects = [
   {
     title: 'SOWRA: Skill DNA Resume Analyzer', icon: '🧬', color: '#ff007f',
-    label: 'Personal project · AI web app',
+    label: 'Personal project · AI-powered web app',
     text: "An AI-powered 'Skill DNA' parser that analyzes resume strengths, identifies career gaps and checks job description alignment instantly in the browser. Its Practice Center lets candidates practice coding and behavioral questions and generates structured learning roadmaps.",
     tags: ['React', 'AI integration', 'Prompt engineering'],
     art: `<div class="a-card"><div class="a-hd">SKILL DNA · RESUME vs JOB</div>
@@ -50,7 +50,7 @@ export const journey = [
     bullets: [
       'neojobz.com & yesppm.com: built responsive, accessible project management and recruitment frontends with React and Angular, with secure token-based authorization using Node.js controllers.',
       'neohrmz.com & whiterobe.in: built server-side microservices, route handlers and multi-tier payload validation with Express.js.',
-      'Designed optimized relational tables and complex queries across SQL, PL/SQL and MongoDB to reduce data access latency.'],
+      'Designed optimized relational tables and complex queries across SQL, PL/SQL to reduce data access latency.'],
     tags: ['React', 'Angular', 'Node.js', 'Express.js', 'SQL', 'PL/SQL', 'MongoDB'] },
 ];
 
