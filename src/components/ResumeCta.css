@@ -121,18 +121,25 @@
   z-index:50;
 }
 
-.resume-menu a{
-  display:block;
-  padding:14px 18px;
-  text-decoration:none;
-  color:#0f172a;
-  font-weight:600;
+.resume-menu button {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-family: inherit;
+  font-size: 16px;
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
 }
 
-.resume-menu a:hover{
-  background:#f8fafc;
-  color:#ff007f;
+.resume-menu button:hover {
+  background: #f8fafc;
+  color: #ff007f;
 }
+
 .rc-dl span{
   font-size:17px;
   font-weight:900;
