@@ -6,22 +6,40 @@ const steps = ['Packing skills…', 'Compiling experience…', 'Adding projects�
 const FILE = '/Resume.pdf'; // put your resume PDF in the public folder with this name
 
 export default function ResumeCta() {
-  const [phase, setPhase] = useState(-1); // -1 idle, 0-3 building, 4 done
+  const [phase, setPhase] = useState(-1); 
+  const [showOptions, setShowOptions] = useState(false);// -1 idle, 0-3 building, 4 done
   const paper = useRef(null);
   const busy = phase >= 0 && phase < 4;
 
-  const download = () => {
-    const a = document.createElement('a');
-    a.href = FILE;
-    a.download = 'Bala_Sowmya_Resume.pdf';
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-  };
+ const download = (file, name) => {
+  const a = document.createElement('a');
+  a.href = file;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+};
 
-  const run = () => {
+  const run = (type) => {
     if (busy) return;
-    const finish = () => { setPhase(4); download(); setTimeout(() => setPhase(-1), 3500); };
+   const finish = () => {
+
+  setPhase(4);
+
+  if(type === "pdf"){
+    download(
+      "/Resume.pdf",
+      "Bala_Sowmya_Resume.pdf"
+    );
+  }else{
+    download(
+      "/resume(updated).docx",
+      "Bala_Sowmya_Resume.docx"
+    );
+  }
+
+  setTimeout(() => setPhase(-1), 3500);
+};
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
     let i = 0;
     setPhase(0);
@@ -52,10 +70,45 @@ export default function ResumeCta() {
           <p>From the classroom to production apps. I build clean React and Angular frontends, solid Node.js backends and the databases behind them.</p>
           <div className="rc-btns">
             <a className="rc-hire" href={`mailto:${profile.email}`}>✉ Hire me</a>
-            <button className="rc-dl" onClick={run} aria-live="polite">
-              <i style={{ width: `${progress}%` }} />
-              <span>{phase === -1 ? '⬇ ' : ''}{label}</span>
-            </button>
+<div className="resume-wrap">
+
+  <button
+    className="rc-dl"
+    onClick={() => setShowOptions(!showOptions)}
+  >
+    <span>📥 Download Resume</span>
+  </button>
+
+  {showOptions && (
+    <div className="resume-menu">
+
+      <p className="resume-note">
+        Select your preferred format
+      </p>
+<a
+  href="#"
+  onClick={(e)=>{
+    e.preventDefault();
+    run("pdf");
+  }}
+>
+  📄 PDF Resume
+</a>
+
+     <a
+  href="#"
+  onClick={(e)=>{
+    e.preventDefault();
+    run("word");
+  }}
+>
+  📝 Word Resume
+</a>
+
+    </div>
+  )}
+
+</div>
           </div>
         </div>
 
