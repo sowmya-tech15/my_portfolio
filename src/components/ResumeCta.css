@@ -1,5 +1,5 @@
 .rc{max-width:1140px;margin:40px auto 0;padding:0 24px}
-.rc-card{position:relative;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:56px;border-radius:32px;background:linear-gradient(135deg,rgba(255,255,255,.96),rgba(255,240,248,.92));border:1px solid rgba(255,0,127,.15);box-shadow:0 30px 70px rgba(255,0,127,.12)}
+.rc-card{position:relative;overflow:visible;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:56px;border-radius:32px;background:linear-gradient(135deg,rgba(255,255,255,.96),rgba(255,240,248,.92));border:1px solid rgba(255,0,127,.15);box-shadow:0 30px 70px rgba(255,0,127,.12)}
 .rc-card::before,.rc-card::after{content:'';position:absolute;border-radius:50%;pointer-events:none;animation:rcFloat 9s ease-in-out infinite alternate}
 .rc-card::before{width:340px;height:340px;right:-90px;top:-130px;background:radial-gradient(circle,rgba(14,165,233,.3),transparent 70%)}
 .rc-card::after{width:300px;height:300px;left:-80px;bottom:-130px;background:radial-gradient(circle,rgba(255,0,127,.22),transparent 70%);animation-delay:-4s}
@@ -9,8 +9,34 @@
 .rc h2{font-size:clamp(30px,4.5vw,46px);font-weight:900;line-height:1.15;margin:16px 0 14px;color:#0f172a}
 .rc h2 span{background:linear-gradient(90deg,#0ea5e9,#ff007f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .rc p{color:#475569;line-height:1.7;max-width:460px}
-.rc-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.rc-hire,.rc-dl{padding:15px 30px;border-radius:30px;font:800 15px inherit;font-family:inherit;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.rc-btns{
+  display:flex;
+  gap:14px;
+  flex-wrap:nowrap;
+  align-items:center;
+}
+.rc-hire,
+.rc-dl{
+  padding:15px 30px;
+  border-radius:30px;
+  font:800 15px inherit;
+  font-family:inherit;
+  text-decoration:none;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  justify-content:center;
+  transition:all .2s;
+}
+
+.rc-hire{
+  min-width:140px;
+}
+
+.rc-dl{
+  min-width:230px;
+}
 .rc-hire{color:#fff;border:none;background:linear-gradient(135deg,#0ea5e9,#ff007f);box-shadow:0 10px 26px rgba(255,0,127,.3);transition:transform .2s}
 .rc-hire:hover{transform:translateY(-3px)}
 .rc-dl{position:relative;overflow:hidden;min-width:230px;justify-content:center;color:#0f172a;background:#fff;border:1.5px solid rgba(255,0,127,.4)}
@@ -38,5 +64,89 @@
 .fl.b{right:-24px;top:150px;color:#ff007f;animation-delay:-1.5s}
 .fl.c{left:-10px;bottom:34px;animation-delay:-3s}
 @keyframes rcBob{to{margin-top:-10px}}
-@media (max-width:860px){.rc-card{grid-template-columns:1fr;padding:34px 24px}.fl{display:none}}
+@media (max-width:860px){
+
+  .rc-card{
+    grid-template-columns:1fr;
+    padding:34px 24px;
+  }
+
+  .fl{
+    display:none;
+  }
+
+  .rc-r{
+    display:none;
+  }
+
+  .rc-btns{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .rc-hire,
+  .rc-dl{
+    width:100%;
+    min-width:unset;
+  }
+
+  .resume-wrap{
+    width:100%;
+  }
+
+  .resume-menu{
+    position:relative;
+    top:10px;
+    left:0;
+    width:100%;
+  }
+}
 @media (prefers-reduced-motion:reduce){.rc-card::before,.rc-card::after,.sk,.fl{animation:none}}
+.rc-alt { margin-top: 14px; font-size: 13px; color: #64748b; }
+.rc-alt a { color: #ff007f; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.resume-wrap{
+  position:relative;
+}
+
+.resume-menu{
+  position:relative;
+  top:60px;
+  left:0;
+  min-width:220px;
+  background:#fff;
+  border:1px solid #e2e8f0;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,.12);
+  z-index:50;
+}
+
+.resume-menu a{
+  display:block;
+  padding:14px 18px;
+  text-decoration:none;
+  color:#0f172a;
+  font-weight:600;
+}
+
+.resume-menu a:hover{
+  background:#f8fafc;
+  color:#ff007f;
+}
+.rc-dl span{
+  font-size:17px;
+  font-weight:900;
+  background:linear-gradient(90deg,#0ea5e9,#ff007f);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.resume-note{
+  margin:0;
+  padding:12px 16px;
+  font-size:12px;
+  font-weight:600;
+  color:#64748b;
+  border-bottom:1px solid #e2e8f0;
+  background:#fafafa;
+}
